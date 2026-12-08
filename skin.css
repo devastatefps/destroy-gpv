@@ -1,0 +1,28 @@
+html,body{background:transparent!important;margin:0;overflow:hidden}
+.controller.custom,.controller.ps4,.controller.ds4{position:relative!important;width:800px!important;height:594px!important;background:url("assets/base.png") center/100% 100% no-repeat!important;--active:#39ff14}
+.controller.disconnected{opacity:.25}
+.controller .buttons,.controller .abxy,.controller .dpad,.controller .sticks,.controller .triggers,.controller .bumpers,.controller .arrows{position:absolute!important;inset:0!important;width:800px!important;height:594px!important;background:none!important;pointer-events:none}
+.controller .button,.controller .face,.controller .stick,.controller .trigger,.controller .bumper,.controller .back,.controller .start,.controller .home,.controller .touchpad{position:absolute!important;box-sizing:border-box;background:none!important;border:0!important;box-shadow:none!important}
+.controller .button,.controller .face,.controller .bumper,.controller .back,.controller .start,.controller .home,.controller .touchpad{opacity:0!important}
+.controller .pressed{opacity:1!important;background:rgba(57,255,20,.76)!important}
+.controller .trigger{background:rgba(57,255,20,.8)!important;opacity:0;}
+.controller .stick{background:url("assets/stick.svg") center/contain no-repeat!important;opacity:1!important;border-radius:50%;}
+.controller .stick.pressed{outline:3px solid #39ff14;}
+.controller .button.y{left:620px!important;top:159px!important;width:54px!important;height:54px!important;border-radius:50%;}
+.controller .button.b{left:677px!important;top:216px!important;width:54px!important;height:54px!important;border-radius:50%;}
+.controller .button.a{left:620px!important;top:273px!important;width:54px!important;height:54px!important;border-radius:50%;}
+.controller .button.x{left:563px!important;top:216px!important;width:54px!important;height:54px!important;border-radius:50%;}
+.controller .face.up{left:135px!important;top:180px!important;width:36px!important;height:43px!important;border-radius:8px;}
+.controller .face.down{left:135px!important;top:263px!important;width:36px!important;height:43px!important;border-radius:8px;}
+.controller .face.left{left:91px!important;top:225px!important;width:43px!important;height:36px!important;border-radius:8px;}
+.controller .face.right{left:173px!important;top:225px!important;width:43px!important;height:36px!important;border-radius:8px;}
+.controller .stick.left{left:220px!important;top:301px!important;width:106px!important;height:106px!important;}
+.controller .stick.right{left:474px!important;top:301px!important;width:106px!important;height:106px!important;}
+.controller .trigger.left{left:106px!important;top:0px!important;width:101px!important;height:90px!important;clip-path:path("M 0 84 Q 5 0 51 0 Q 96 0 101 84 Q 50 75 0 84 Z");}
+.controller .bumper.left{left:106px!important;top:91px!important;width:101px!important;height:23px!important;border-radius:50% 50% 12% 12%;}
+.controller .trigger.right{left:593px!important;top:0px!important;width:101px!important;height:90px!important;clip-path:path("M 0 84 Q 5 0 51 0 Q 96 0 101 84 Q 50 75 0 84 Z");}
+.controller .bumper.right{left:593px!important;top:91px!important;width:101px!important;height:23px!important;border-radius:50% 50% 12% 12%;}
+.controller .back{left:225px!important;top:142px!important;width:27px!important;height:45px!important;border-radius:12px;}
+.controller .start{left:547px!important;top:142px!important;width:27px!important;height:45px!important;border-radius:12px;}
+.controller .home{left:379px!important;top:339px!important;width:42px!important;height:42px!important;border-radius:12px;}
+.controller .touchpad{left:274px!important;top:124px!important;width:252px!important;height:144px!important;border-radius:12px;}
